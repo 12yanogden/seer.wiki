@@ -1,1 +1,1 @@
-Welcome to the replace wiki!
+Welcome to the seer wiki!

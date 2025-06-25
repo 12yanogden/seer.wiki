@@ -1,0 +1,195 @@
+{
+  "main": {
+    "id": "4fbaeefdb84e36f5",
+    "type": "split",
+    "children": [
+      {
+        "id": "f748463313b5e789",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c7ac0ae6b7b294a3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "decision_explanations/Why is the struct called Hit instead of Match?.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Why is the struct called Hit instead of Match?"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7c43c7897c91b133",
+    "type": "split",
+    "children": [
+      {
+        "id": "dd799e068997411a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "090cd5f6706e305f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "3efea471bb52131c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "810005ef00db3b0e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "0427f6e22977a9b5",
+    "type": "split",
+    "children": [
+      {
+        "id": "a726b0898c53023c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "278eae0bd705b9ee",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": true,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "613c4df15ec3b75b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "3a58b3445b3b064e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "20960ef6de63c6d7",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "copilot:Open Copilot Chat": false,
+      "obsidian-kanban:Create new board": false
+    }
+  },
+  "active": "c7ac0ae6b7b294a3",
+  "lastOpenFiles": [
+    "decision_explanations/String vs &str in CommandData.md",
+    "decision_explanations/Why is the struct called Hit instead of Match?.md",
+    "decision_explanations/Why is the struct called Hit instead of Match?",
+    "dev_logs/2025.06.15.22.32.45.md",
+    "dev_logs/2025.06.08.09.18.59.md",
+    "dev_logs/2025.06.07.22.24.18.md",
+    "systems/Command Builder.md",
+    "systems/Dataflow.md",
+    "systems/Dynamic Behavior Support.md",
+    "systems/Dataflow/Dataflow.md",
+    "systems/Building the Command",
+    "systems/Dataflow",
+    "systems/Dataflow/cor.canvas",
+    "patterns/dto/state.canvas",
+    "patterns/dto",
+    "systems",
+    "Untitled Diagram.svg",
+    "Untitled Diagram 1.svg",
+    "Home.md",
+    "dev_logs/template.md",
+    "dev_logs"
+  ]
+}
